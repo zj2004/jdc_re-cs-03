@@ -11,7 +11,7 @@
 ## 特点
 
 - [OpenWRT](https://github.com/openwrt/openwrt)官方源码，和设备专用补丁
-- 全功能OpenSSH
+- 轻量 Dropbear SSH（NSS 精简版）
 - 编译全部KMOD安装包，确保安装软件不缺依赖，KMOD安装包在压缩包文件snapshots.tar.gz中
 - 发布版本分别为没有NSS加速功能的主线版本和带NSS加速的[Kuncy7](https://github.com/kuncy7/openwrt-nss-edma)仓库版本
 
